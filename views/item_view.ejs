@@ -13,18 +13,18 @@
 <div class="container">
 
 <div class="pb-2 mt-4 mb-2 border-bottom">
-	<h1>Best Friend</h1>
-	<p>(<a href="items.html">back</a>)</p>
+	<h1><%= items2[ite2].name %></h1>
+	<p>(<a href="/items">back</a>)</p>
 </div>
 
 <div class="row">
 	<div class="col-4">
-		<img class="img-fluid" src="https://cdn.shopify.com/s/files/1/0471/8329/8726/articles/shutterstock_1985641697_1500x.jpg?v=1627418389">
+		<img class="img-fluid" src="<%= items2[ite2].pic %>">
 	</div>
 
 	<div class="col-4">
-		<div>Occasionally rabid, but always there for you.</div>
-		<div><em>$12.34</em></div>
+		<div><%= items2[ite2].desc %></div>
+		<div><em><%= items2[ite2].price %></em></div>
 	</div>
 </div>
 

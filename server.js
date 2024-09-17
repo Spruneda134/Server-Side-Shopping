@@ -6,7 +6,7 @@ const PORT = 8080;
 const static_dir = path.join(__dirname, 'static');
 
 const db = [
-
+    {},
 
 ];
 
