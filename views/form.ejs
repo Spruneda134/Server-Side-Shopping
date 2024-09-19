@@ -16,12 +16,17 @@ integrity="sha384-1BmE4kWBq78iYhFldvKuhfTAU6auU8tT94WrHftjDbrCEXSU1oBoqyl2QvZ6jI
 	<div class="">
 		<div class="card w-100 mt-3">
 			<div class="card-body">
-				<form action="some_route" method="POST">
+				<% if (locals.error) { %>
+				<div class="alert alert-danger" role="alert">
+					<%=error%>
+				  </div>
+				  <% } %>
+				<form action="/response/893" method="POST">
 					<div class="p-2">
-					 	<input type="textbox" class="form-control mb-1" name="mytextbox"/>
+					 	<input type="textbox" class="form-control mb-1" name="name"/>
 					 </div>
 					 <div class="p-2">
-						<select class="form-select" name="myselect" aria-label="Default select example">
+						<select class="form-select" name="number" aria-label="Default select example">
 							<option value="1">One</option>
 							<option value="2">Two</option>
 							<option value="3">Three</option>
@@ -29,7 +34,7 @@ integrity="sha384-1BmE4kWBq78iYhFldvKuhfTAU6auU8tT94WrHftjDbrCEXSU1oBoqyl2QvZ6jI
 					</div>
 					<div class="p-2">
 						<div class="form-check">
-							<input class="form-check-input" type="checkbox" name="mycheck" value="thecheckvalue">
+							<input class="form-check-input" type="checkbox" name="doit" value="thecheckvalue">
 							<label class="form-check-label">
 							This is a checkbox
 							</label>
@@ -37,13 +42,13 @@ integrity="sha384-1BmE4kWBq78iYhFldvKuhfTAU6auU8tT94WrHftjDbrCEXSU1oBoqyl2QvZ6jI
 					</div>
 					<div class="p-2">
 						<div class="form-check">
-							<input class="form-check-input" type="radio" name="myradio" value="radioval1">
+							<input class="form-check-input" type="radio" name="thingone" value="radioval1">
 							<label class="form-check-label">
 							  Radio option one
 							</label>
 						</div>
 						<div class="form-check">
-							<input class="form-check-input" type="radio" name="myradio" value="radioval2">
+							<input class="form-check-input" type="radio" name="thingone" value="radioval2">
 							<label class="form-check-label">
 							  Radio option two
 							</label>
